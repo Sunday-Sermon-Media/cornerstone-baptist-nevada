@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://sunday-sermon-media.github.io/cornerstone-baptist-nevada/sitemap.xml
